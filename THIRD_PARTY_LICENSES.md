@@ -54,6 +54,42 @@ Special thanks to **Émilie Gillet** for creating Mutable Instruments and open-s
 
 ---
 
+## Sophie (Sophie EX engine)
+
+The Sophie EX engine (35) voices its drums with a Rust port of **Sophie**, the metallic FM percussion synthesizer by **Matt Estela**, written for Schwung on Ableton Move. Its Pipe and Boom models and its smooth feedback and brightness ideas are adapted by Sophie from **digisophie** (by soejrd, MIT, the same license text). The Rust port derives from the C++ port in kablolar (an instrument by the author of EUCLIDTRACK), which follows Sophie's code line by line; the grooves around it are Greed's.
+
+- **Sophie:** https://github.com/mestela/schwung-sophie (ported at commit abd132dc50b43f1f1bd775d3a9faf11e70fb9d9c)
+- **digisophie:** https://github.com/soejrd/digisophie (commit ee4ff40)
+
+### MIT License (Sophie)
+
+```
+MIT License
+
+Copyright (c) 2026 Matt Estela
+Copyright (c) 2026 digisophie contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+---
+
 ## vaixterm
 
 On the TrimUI Brick, EUCLIDTRACK's interface runs inside a modified build of **vaixterm**, a lightweight SDL terminal emulator by **Stanley00**, published under the MIT License.
